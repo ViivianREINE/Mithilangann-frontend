@@ -1,0 +1,132 @@
+@import "tailwindcss";
+@import "@fontsource-variable/fraunces";
+@import "@fontsource/tiro-devanagari-hindi/400.css";
+@import "@fontsource/tiro-devanagari-hindi/400-italic.css";
+@import "@fontsource/mukta/400.css";
+@import "@fontsource/mukta/500.css";
+@import "@fontsource/mukta/600.css";
+@import "@fontsource/mukta/700.css";
+@import "@fontsource/noto-sans-tirhuta/400.css";
+
+/* ------------------------------------------------------------------
+   Mithilangan design tokens (see PROJECT-OPERATIONS/DESIGN-SYSTEM.md)
+   ------------------------------------------------------------------ */
+@theme {
+  --color-night: #42205d;
+  --color-plum: #79509b;
+  --color-paper: #f4e9d9;
+  --color-paper-deep: #eadbc4;
+  --color-terracotta: #c65c42;
+  --color-haldi: #d5a64c;
+  --color-leaf: #526b48;
+  --color-ink: #1e1426;
+  --color-kajal: #120a18;
+  --color-ink-soft: #4a3d52;
+
+  --font-display: "Fraunces Variable", "Tiro Devanagari Hindi", Georgia, serif;
+  --font-deva: "Tiro Devanagari Hindi", "Fraunces Variable", serif;
+  --font-sans: "Mukta", system-ui, sans-serif;
+  --font-tirhuta: "Noto Sans Tirhuta", "Mukta", sans-serif;
+
+  --breakpoint-xs: 30rem;
+}
+
+:root {
+  color-scheme: light;
+  --paper-fibres: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .35 0 0 0 0 .25 0 0 0 0 .15 0 0 0 .07 0'/%3E%3C/filter%3E%3Crect width='240' height='240' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+body {
+  background-color: var(--color-paper);
+  background-image: var(--paper-fibres);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  font-size: 1.0625rem;
+  line-height: 1.7;
+  text-rendering: optimizeLegibility;
+}
+
+:lang(hi), :lang(mai), :lang(anp) { line-height: 1.85; }
+.font-display:lang(hi), .font-display:lang(mai), .font-display:lang(anp) { font-family: var(--font-deva); }
+
+::selection { background: var(--color-haldi); color: var(--color-kajal); }
+
+:focus-visible { outline: 3px solid var(--color-night); outline-offset: 3px; }
+.on-dark :focus-visible, .on-dark:focus-visible { outline-color: var(--color-haldi); }
+
+/* Reusable surfaces */
+@utility paper-deep { background-color: var(--color-paper-deep); background-image: var(--paper-fibres); }
+@utility night-sky {
+  background-color: var(--color-night);
+  background-image: var(--paper-fibres), radial-gradient(ellipse at 70% 0%, #5a2f7a 0%, transparent 60%);
+  color: var(--color-paper);
+}
+@utility dusk {
+  background-image: var(--paper-fibres), linear-gradient(180deg, #2a1240 0%, var(--color-night) 30%, var(--color-plum) 62%, var(--color-terracotta) 88%, var(--color-haldi) 100%);
+  color: var(--color-paper);
+}
+
+/* Double rule with hatched infill: the Mithila border, as a CSS utility */
+@utility double-rule {
+  position: relative;
+  border-top: 1.5px solid currentColor;
+  padding-top: 7px;
+  background-image: repeating-linear-gradient(-55deg, currentColor 0 1px, transparent 1px 5px);
+  background-size: 100% 6px;
+  background-repeat: no-repeat;
+  background-position: 0 2px;
+}
+@utility double-rule-bottom {
+  height: 9px;
+  border-top: 1.5px solid currentColor;
+  border-bottom: 1.5px solid currentColor;
+  background-image: repeating-linear-gradient(-55deg, currentColor 0 1px, transparent 1px 5px);
+  opacity: .9;
+}
+
+/* Long-form reading */
+.prose-mithila { max-width: 68ch; }
+.prose-mithila p { margin: 0 0 1.1em; }
+.prose-mithila h2, .prose-mithila h3 { font-family: var(--font-display); color: var(--color-night); margin: 1.6em 0 .5em; line-height: 1.2; }
+.prose-mithila h2 { font-size: 1.6rem; } .prose-mithila h3 { font-size: 1.3rem; }
+.prose-mithila strong { color: var(--color-night); font-weight: 700; }
+.prose-mithila em { font-style: italic; }
+.prose-mithila ul, .prose-mithila ol { margin: 0 0 1.2em; padding-left: 1.4em; }
+.prose-mithila ul { list-style: none; padding-left: 1.2em; }
+.prose-mithila ul > li { position: relative; margin: .35em 0; }
+.prose-mithila ul > li::before { content: ""; position: absolute; left: -1.05em; top: .72em; width: .5em; height: .5em; border: 1.5px solid var(--color-terracotta); transform: rotate(45deg); }
+.prose-mithila ol { list-style: decimal; }
+.prose-mithila ol > li { margin: .5em 0; padding-left: .2em; }
+.prose-mithila ol > li::marker { color: var(--color-terracotta); font-family: var(--font-display); font-weight: 600; }
+.prose-mithila a { color: var(--color-night); text-decoration: underline; text-decoration-color: var(--color-terracotta); text-underline-offset: 3px; }
+.on-dark .prose-mithila strong, .on-dark .prose-mithila h2, .on-dark .prose-mithila h3 { color: var(--color-haldi); }
+
+/* Reveal on scroll (progressive enhancement; see components/Reveal) */
+.reveal { opacity: 1; transform: none; }
+.js .reveal:not(.is-visible) { opacity: 0; transform: translateY(18px); }
+.js .reveal { transition: opacity .6s ease-out, transform .6s ease-out; }
+@media (prefers-reduced-motion: reduce) { .js .reveal:not(.is-visible) { opacity: 1; transform: none; } }
+
+/* Doorway opening on the Arrival */
+@keyframes door-left { 80% { opacity: 1; } to { transform: perspective(1200px) rotateY(-88deg); opacity: 0; visibility: hidden; } }
+@keyframes door-right { 80% { opacity: 1; } to { transform: perspective(1200px) rotateY(88deg); opacity: 0; visibility: hidden; } }
+@keyframes rise { from { transform: translateY(40px); opacity: 0; } to { transform: none; opacity: 1; } }
+@keyframes sway { 0%, 100% { transform: rotate(-2deg); } 50% { transform: rotate(2deg); } }
+@keyframes swim { 0%, 100% { transform: translateX(0) rotate(0); } 50% { transform: translateX(6px) rotate(-3deg); } }
+@keyframes flicker { 0%, 100% { opacity: 1; transform: scaleY(1); } 45% { opacity: .85; transform: scaleY(.92); } 70% { opacity: .95; transform: scaleY(1.05); } }
+.door-left { transform-origin: left center; animation: door-left 1.6s .5s cubic-bezier(.6,.05,.3,1) forwards; }
+.door-right { transform-origin: right center; animation: door-right 1.6s .5s cubic-bezier(.6,.05,.3,1) forwards; }
+.anim-rise { animation: rise .9s 1.2s ease-out both; }
+.anim-sway { animation: sway 6s ease-in-out infinite; transform-origin: bottom center; }
+.anim-swim { animation: swim 5s ease-in-out infinite; }
+.anim-flicker { animation: flicker 2.4s ease-in-out infinite; transform-origin: bottom center; }
+@media (prefers-reduced-motion: reduce) {
+  .door-left, .door-right { animation: none; display: none; }
+  .anim-rise, .anim-sway, .anim-swim, .anim-flicker { animation: none; }
+}
+
+.scrollbar-none { scrollbar-width: none; }
+.scrollbar-none::-webkit-scrollbar { display: none; }
