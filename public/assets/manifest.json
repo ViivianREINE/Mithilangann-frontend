@@ -1,0 +1,117 @@
+{
+  "description": "Register of original illustrations made for Mithilangan. All are vector components in src/components/art/Motifs.tsx, rendered responsively (no fixed raster sizes). They are illustrations in the Mithila idiom, not documentation.",
+  "author": "Mithilangan project (ViivianREINE)",
+  "illustrations": [
+    {
+      "id": "fish",
+      "component": "Fish",
+      "title": "Fish (machh)",
+      "alt": "Golden fish with scale field, hatched gill band and frontal Mithila eye",
+      "usage": "Abundance, fertility; used in Music, Everyday and dividers",
+      "type": "illustration",
+      "format": "SVG (React component)",
+      "licence": "Original work for Mithilangan, © project owner"
+    },
+    {
+      "id": "lotus",
+      "component": "Lotus",
+      "title": "Lotus (purain)",
+      "alt": "Eight-petalled lotus in terracotta and haldi with hatched inner petals",
+      "usage": "Centre of the kohbar; Rituals room",
+      "type": "illustration",
+      "format": "SVG (React component)",
+      "licence": "Original work for Mithilangan, © project owner"
+    },
+    {
+      "id": "sunface",
+      "component": "SunFace",
+      "title": "Sun with a face",
+      "alt": "Sun with alternating triangular and leaf rays and a painted face",
+      "usage": "Chhath and Festivals room",
+      "type": "illustration",
+      "format": "SVG (React component)",
+      "licence": "Original work for Mithilangan, © project owner"
+    },
+    {
+      "id": "peacock",
+      "component": "Peacock",
+      "title": "Peacock",
+      "alt": "Purple peacock with fan of eye feathers",
+      "usage": "Love and courtship; Art room",
+      "type": "illustration",
+      "format": "SVG (React component)",
+      "licence": "Original work for Mithilangan, © project owner"
+    },
+    {
+      "id": "bamboo",
+      "component": "Bamboo",
+      "title": "Bamboo",
+      "alt": "Segmented bamboo stem with paired leaves",
+      "usage": "Lineage; Arrival",
+      "type": "illustration",
+      "format": "SVG (React component)",
+      "licence": "Original work for Mithilangan, © project owner"
+    },
+    {
+      "id": "turtle",
+      "component": "Turtle",
+      "title": "Turtle",
+      "alt": "Turtle with hexagonal shell and hatched plates",
+      "usage": "Land room",
+      "type": "illustration",
+      "format": "SVG (React component)",
+      "licence": "Original work for Mithilangan, © project owner"
+    },
+    {
+      "id": "parrot",
+      "component": "Parrot",
+      "title": "Parrot",
+      "alt": "Green parrot with red beak on a stem",
+      "usage": "Messenger of lovers; Language room",
+      "type": "illustration",
+      "format": "SVG (React component)",
+      "licence": "Original work for Mithilangan, © project owner"
+    },
+    {
+      "id": "lamp",
+      "component": "Lamp",
+      "title": "Clay lamp (diya)",
+      "alt": "Terracotta oil lamp with flickering flame",
+      "usage": "Festivals, Arrival, empty states",
+      "type": "illustration",
+      "format": "SVG (React component)",
+      "licence": "Original work for Mithilangan, © project owner"
+    },
+    {
+      "id": "soop",
+      "component": "Soop",
+      "title": "Soop (winnowing tray)",
+      "alt": "Woven bamboo tray with fruit and thekua",
+      "usage": "Chhath offerings; Everyday room",
+      "type": "illustration",
+      "format": "SVG (React component)",
+      "licence": "Original work for Mithilangan, © project owner"
+    },
+    {
+      "id": "treeoflife",
+      "component": "TreeOfLife",
+      "title": "Tree of life",
+      "alt": "Tree with leaf-shaped blossoms on a hatched ground",
+      "usage": "Mithila Today room",
+      "type": "illustration",
+      "format": "SVG (React component)",
+      "licence": "Original work for Mithilangan, © project owner"
+    },
+    {
+      "id": "conch",
+      "component": "Conch",
+      "title": "Conch (shankh)",
+      "alt": "Ribbed conch shell",
+      "usage": "Origins room",
+      "type": "illustration",
+      "format": "SVG (React component)",
+      "licence": "Original work for Mithilangan, © project owner"
+    }
+  ],
+  "documentary": "Documentary photographs are not stored in this repository; they are registered in the CMS media library with creator, licence and source page, and served from Wikimedia Commons."
+}
